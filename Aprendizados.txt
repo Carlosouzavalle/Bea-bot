@@ -1,0 +1,30 @@
+Day 1: what i learn today.
+
+How to create a basic code to my bot some functions
+
+import discord the library to interact with the discord APi
+
+from discord.ext import comands import the commands extension for creati  commands easily
+
+from dotenv import load_dotenv import the load_dotenv function to load enviroment variables from a .env file
+
+import os import the module to acess enviroment variables 
+
+load_dotenv load enviroment variables from the .env file
+
+TOKEN = os.getenv("TOKEN") get the bot token the enviroment variable
+
+intents = discord.Intents.all() # Enable all intents (you can customize this based on your needs)
+
+bot = commands.Bot(".", intents=intents) # Create a bot instance with default command prefix (you can change this if needed)
+
+bot.event 
+async def coe(ctx: commands.Context):
+nome =  ctx.author
+print(f"Fala {nome}, Tudo beleza? )
+
+it create a event when you start  o will recieve this message 
+# ctx is the context of the command, which includes information about the message, the channel, the author, etc.
+# reply is a method that sends a message in the same channel as the command was used, and it can also mention the user who used the command if you want.
+# send a message to the channel where the command was used, mentioning the user who used the command and greeting them.
+
